@@ -1,0 +1,73 @@
+    #ValueError: theres an error in a value like entering a word instead of an integer 
+    #NameError: theres an undefined value you've called in ur code
+    #SyntaxError: you've made an error in the syntax of a code
+    #pass: it CATCHES an error, but passes it and doesn't show the user a weird message
+    
+try: 
+    x= int(input("What is x? "))
+    print(f"x is {x}")
+except ValueError:
+    print("The entered value is not an integer!!")
+else: 
+    print(f"x is {x}")
+
+    
+###
+
+try: 
+    x= int(input("What is x? "))
+    print(f"x is {x}")
+except ValueError:
+    while x.isnotint():
+      x= int(input("Please enter another value: "))
+else: 
+    print(f"x is {x}")
+
+###
+
+while True:
+  try:
+    x= int(input("what is x? "))
+  except ValueError:
+    print("x is not an integer!!")
+  else:
+    break
+print(f"x is {x}")
+
+###
+
+def main():
+  x = get_int()
+  print(f"x is {x}")
+
+def get_int():
+  while True:
+    try:
+      x= int(input("what is x? "))
+
+    except ValueError:
+      print("x is not an integer!!")
+    else:
+      break
+  return x
+
+main()
+
+###
+
+def main():
+  x = get_int()
+  print(f"x is {x}")
+
+def get_int():
+  while True:
+    try:
+      x= int(input("what is x? "))
+
+    except ValueError:
+      pass
+    else:
+      break
+  return x
+
+main()
